@@ -97,7 +97,7 @@ $(function(){ initResizable(false); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__2github_2workspace_2README"></a></p>
-<p><img src="https://github.com/libscran/partisub/actions/workflows/run-tests.yaml/badge.svg" alt="Unit tests" style="pointer-events: none;" class="inline"/> <img src="https://github.com/libscran/partisub/actions/workflows/doxygenate.yaml/badge.svg" alt="Documentation" style="pointer-events: none;" class="inline"/> <a href="https://codecov.io/gh/libscran/partisub"><img src="https://codecov.io/gh/libscran/partisub/graph/badge.svg?token=bmenggvgzE" alt="Codecov" style="pointer-events: none;" class="inline"/></a></p>
+<p><img src="https://github.com/libscran/partisub/actions/workflows/run-tests.yaml/badge.svg" alt="Unit tests" style="pointer-events: none;" class="inline"/> <img src="https://github.com/libscran/partisub/actions/workflows/doxygenate.yaml/badge.svg" alt="Documentation" style="pointer-events: none;" class="inline"/> <a href="https://codecov.io/gh/libscran/partisub"><img src="https://codecov.io/gh/libscran/partisub/graph/badge.svg?token=Gma3vXjqFo" alt="Codecov" style="pointer-events: none;" class="inline"/></a></p>
 <h1>Overview</h1>
 <p>Consider a dataset where observations are grouped into discrete partitions, e.g., clusters, factors. We would like to sample a subset of observations for further analysis, typically in time-consuming steps where the full dataset would be too large. In doing so, we would also like to preserve the distribution of cells across partitions within the subset. This improves the relevance of subset's results when extrapolated to the full dataset.</p>
 <p><b>partisub</b> implements a simple algorithm for subsampling a dataset with user-defined partitions. It subsamples observations within each partition to minimize the effect of sampling noise on the relative frequencies of partitions in the subset. Optionally, it can also force partitions to be represented by at least one observation. This is useful for guaranteeing the presence of low-frequency partitions, e.g., rare cell types in single-cell applications.</p>
@@ -135,13 +135,13 @@ $(function(){ initResizable(false); });
 <div class="line"> </div>
 <div class="line"># For libaries</div>
 <div class="line">target_link_libraries(mylib INTERFACE libscran::partisub)</div>
-</div><!-- fragment --><p>By default, this will use <code>FetchContent</code> to fetch all external dependencies. Applications should consider pinning versions of all dependencies - see <a href="extern/CMakeLists.txt"><code>extern/CMakeLists.txt</code></a> for suggested versions. If you want to install them manually, use <code>-DMUMOSA_FETCH_EXTERN=OFF</code>.</p>
+</div><!-- fragment --><p>By default, this will use <code>FetchContent</code> to fetch all external dependencies. Applications should consider pinning versions of all dependencies - see <a href="extern/CMakeLists.txt"><code>extern/CMakeLists.txt</code></a> for suggested versions. If you want to install them manually, use <code>-DPARTISUB_FETCH_EXTERN=OFF</code>.</p>
 <h2>CMake with <code>find_package()</code></h2>
 <div class="fragment"><div class="line">find_package(libscran_partisub CONFIG REQUIRED)</div>
 <div class="line">target_link_libraries(mylib INTERFACE libscran::partisub)</div>
 </div><!-- fragment --><p>To install the library, use:</p>
 <div class="fragment"><div class="line">mkdir build &amp;&amp; cd build</div>
-<div class="line">cmake .. -DNENESUB_TESTS=OFF</div>
+<div class="line">cmake .. -DPARTISUB_TESTS=OFF</div>
 <div class="line">cmake --build . --target install</div>
 </div><!-- fragment --><p>Again, this will use <code>FetchContent</code> to retrieve dependencies, see comments above.</p>
 <h2>Manual</h2>
