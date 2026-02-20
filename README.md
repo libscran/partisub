@@ -2,7 +2,7 @@
 
 ![Unit tests](https://github.com/libscran/partisub/actions/workflows/run-tests.yaml/badge.svg)
 ![Documentation](https://github.com/libscran/partisub/actions/workflows/doxygenate.yaml/badge.svg)
-[![Codecov](https://codecov.io/gh/libscran/partisub/graph/badge.svg?token=bmenggvgzE)](https://codecov.io/gh/libscran/partisub)
+[![Codecov](https://codecov.io/gh/libscran/partisub/graph/badge.svg?token=Gma3vXjqFo)](https://codecov.io/gh/libscran/partisub)
 
 ## Overview
 
@@ -65,7 +65,7 @@ target_link_libraries(mylib INTERFACE libscran::partisub)
 
 By default, this will use `FetchContent` to fetch all external dependencies.
 Applications should consider pinning versions of all dependencies - see [`extern/CMakeLists.txt`](extern/CMakeLists.txt) for suggested versions.
-If you want to install them manually, use `-DMUMOSA_FETCH_EXTERN=OFF`.
+If you want to install them manually, use `-DPARTISUB_FETCH_EXTERN=OFF`.
 
 ### CMake with `find_package()`
 
@@ -78,7 +78,7 @@ To install the library, use:
 
 ```sh
 mkdir build && cd build
-cmake .. -DNENESUB_TESTS=OFF
+cmake .. -DPARTISUB_TESTS=OFF
 cmake --build . --target install
 ```
 

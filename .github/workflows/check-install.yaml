@@ -30,8 +30,8 @@ jobs:
         cmake_minimum_required(VERSION 3.24)
         project(test_install)
         add_executable(whee source.cpp)
-        find_package(libscran_nenesub)
-        target_link_libraries(whee libscran::nenesub)
+        find_package(libscran_partisub)
+        target_link_libraries(whee libscran::partisub)
         EOF
         wd=$(pwd)
         cd _downstream && cmake -S . -B build -DCMAKE_PREFIX_PATH=${wd}/_deps
